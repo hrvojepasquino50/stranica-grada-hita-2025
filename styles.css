@@ -1,0 +1,34 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin: 0;
+padding: 0;
+background-color: white;
+}
+
+header{
+color: white;
+background: darkblue;
+text-align: center;
+padding: 5px;  
+}
+
+.zadar{
+max-width: 1000px;
+margin: 20px auto;
+padding: 20px;
+}
+
+img{border:1px solid white;
+border-radius: 8px;
+margin-top:10px;}
+
+
+h2{color: darkblue;
+}
+
+footer{
+background: darkblue;
+color: white;
+text-align: center;
+padding: 5px;
+}
